@@ -8,7 +8,7 @@
 
 ## 🚀 Sobre Mim
 
-Sou estudante de Redes de Computadores com paixão por infraestrutura e novas tecnologias. Estou em constante evolução, explorando o vasto universo da computação para conectar e automatizar o mundo.
+Estudei Redes de Computadores por paixão a novas tecnologias. Estou em constante evolução, explorando o vasto universo da computação para conectar e automatizar o mundo.
 
 Minha experiência prática se concentra em:
 
