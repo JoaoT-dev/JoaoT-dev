@@ -8,65 +8,99 @@
 
 ## 🚀 Sobre Mim
 
-Estudei Redes de Computadores por paixão a novas tecnologias. Estou em constante evolução, explorando o vasto universo da computação para conectar e automatizar o mundo.
+Olá! Sou estudante de Tecnologia da Informação, com formação técnica em Redes de Computadores e interesse em desenvolvimento de software, computação e infraestrutura.
 
-Minha experiência prática se concentra em:
+Gosto de aprender por meio da prática e transformar conhecimentos em projetos, explorando diferentes áreas da tecnologia e buscando constantemente evoluir minhas habilidades técnicas.
 
-* Monitoramento e Automação: Proficiência em Zabbix e Grafana para garantir a saúde e performance de sistemas.
-* Ambientes e Cloud: Administração de sistemas Linux, gerenciamento de máquinas virtuais e atuação com soluções Cloud nas plataformas AWS e Azure.
+Tenho conhecimentos e experiência acadêmica/prática em diferentes áreas da tecnologia, principalmente:
 
-Sou movido pela curiosidade! Acredito que a tecnologia é um universo vasto demais para focar em uma só área. Por isso, estou sempre me aventurando em diferentes tópicos, desde o backend de servidores até o desenvolvimento e o mundo web.
-Quando não estou imerso em configurações de rede ou scripts, gosto de equilibrar a lógica das máquinas com um bom videogame.
+- 💻 Desenvolvimento e programação
+- 🌐 Redes de computadores
+- 🐧 Linux e administração de sistemas
+- ☁️ Cloud Computing
+- 📊 Monitoramento de infraestrutura
+- ⚙️ Automação
+- 🌎 Desenvolvimento Web
 
-Interessado em trocar ideias sobre tecnologia, redes ou games? Fique à vontade para entrar em contato!
+Minha formação em Redes de Computadores me proporcionou uma base sólida em infraestrutura, enquanto meus estudos e projetos pessoais me permitem explorar cada vez mais o desenvolvimento de software e outras áreas da computação.
+
+Atualmente, busco oportunidades de estágio em Tecnologia da Informação, nas quais possa aplicar meus conhecimentos, aprender com profissionais da área e contribuir para projetos reais.
 
 <p align="right">
   <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/kyogre.gif" alt="Kyogre" width="100px">
 </p>
 
-## 🛠️ Tech Stack & Ferramentas
+## 🛠️ Tech Stack
 
-### Cloud & Sistemas Operacionais
+### Cloud
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,linux,debian,ubuntu,windows&perline=6">
+  <img src="https://skillicons.dev/icons?i=aws,azure&perline=6">
 </p>
 
-### Linguagens & Ferramentas
+### Sistemas Operacionais
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,cpp,notion,mariadb&perline=6">
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,windows&perline=6">
 </p>
 
-### Ferramentas de Produtividade
+### Linguagens
+
 <p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/Opera%20GX-EE2950?logo=operagx&logoColor=fff">
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?logo=GoogleChrome&logoColor=white">
-  <img src="https://img.shields.io/badge/Google%20Drive-4285F4?logo=googledrive&logoColor=fff">
-  <img src="https://img.shields.io/badge/GameMaker-000?logo=gamemaker&logoColor=fff">
-  <img src="https://img.shields.io/badge/Epic%20Games-%23313131.svg?logo=epicgames&logoColor=white">
-  <img src="https://img.shields.io/badge/Steam-%23000000.svg?logo=steam&logoColor=white">
+  <img src="https://skillicons.dev/icons?i=js,html,css&perline=6">
 </p>
 
-## 🏆 Certificações
+### Ferramentas
 
-| Categoria | Certificação | Título |
-| :---: | :---: | :--- |
-| ![CISCO](https://img.shields.io/badge/CISCO-black?style=flat&logo=cisco&logoColor=white) | CCNA | Introduction to Networks |
-| ![CISCO](https://img.shields.io/badge/CISCO-black?style=flat&logo=cisco&logoColor=white) | CCNA | Switching, Routing, and Wireless Essentials |
-| ![AWS](https://img.shields.io/badge/AWS-black?style=flat&logo=amazon&logoColor=white) | AWS Academy | Cloud Foundations |
-| ![AWS](https://img.shields.io/badge/AWS-black?style=flat&logo=amazon&logoColor=white) | AWS Academy | Cloud Developing |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,github,git&perline=6">
+</p>
 
-## 💡 Projetos em Destaque
+## 📂 Projetos em destaque
 
-* SmartHome Sensations: Casa inteligente para PCDs com uso de IOT.
-* SentinelWatch: Monitoramento On-Premises robusto com Zabbix e Grafana.
-* CommerCloud: Infraestrutura em Cloud usando AWS e Azure.
+### 🌐 Portfólio
 
-## 🌟 Conquistas
+Meu portfólio pessoal, reunindo projetos, conhecimentos e experiências na área de tecnologia.
 
-* Conclusão do Curso Técnico de Redes.
-* Participação no evento Tempest Academy Conference 2024.
-* Visita a CISCO São Paulo
+**Tecnologias:** `HTML` `CSS` `JavaScript`
+
+### 📊 SentinelWatch
+
+Projeto de monitoramento de infraestrutura utilizando **Zabbix e Grafana**, desenvolvido para acompanhar a disponibilidade e o desempenho de ambientes monitorados.
+
+**Tecnologias:** `Linux` `Zabbix` `Grafana` `Monitoramento`
+
+### ☁️ CommerCloud
+
+Projeto acadêmico voltado à infraestrutura em Cloud, explorando soluções e serviços das plataformas **AWS e Microsoft Azure**.
+
+**Tecnologias:** `AWS` `Azure` `Cloud Computing`
+
+### 🏠 SmartHome Sensations
+
+Projeto multidisciplinar de **IoT e acessibilidade**, desenvolvido com o objetivo de explorar soluções de casa inteligente voltadas a pessoas com deficiência.
+
+**Tecnologias:** `IoT` `Redes` `Automação`
+
+### ⚡ Thevenin & Norton
+
+Aplicação web voltada ao estudo e cálculo de circuitos elétricos utilizando os **Teoremas de Thévenin e Norton**.
+
+**Tecnologias:** `HTML` `CSS` `JavaScript`
+
+### 🧠 Praticando JavaScript
+
+Repositório dedicado ao estudo e prática de **JavaScript**, contendo exercícios, experimentos e projetos desenvolvidos durante meu processo de aprendizagem.
+
+**Tecnologia:** `JavaScript`
+
+## 🌟 Experiências & Atividades
+
+- 🎓 Conclusão do curso Técnico em Redes de Computadores pelo SENAI
+- 🛡️ Participação na Tempest Academy Conference 2024
+- 🌐 Visita técnica à Cisco São Paulo em 2025
+- 💻 Desenvolvimento de projetos pessoais e acadêmicos
+- 📚 Estudos contínuos em tecnologia e computação
 
 ---
 
