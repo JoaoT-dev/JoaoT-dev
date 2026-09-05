@@ -8,7 +8,7 @@
 
 ## 🚀 Sobre Mim
 
-Olá! Sou estudante de Tecnologia da Informação, com formação técnica em Redes de Computadores e interesse em desenvolvimento de software, computação e infraestrutura.
+Olá! Sou estudante de Engenharia de Software, com formação técnica em Redes de Computadores e interesse em desenvolvimento de software, computação e infraestrutura.
 
 Gosto de aprender por meio da prática e transformar conhecimentos em projetos, explorando diferentes áreas da tecnologia e buscando constantemente evoluir minhas habilidades técnicas.
 
@@ -19,7 +19,6 @@ Tenho conhecimentos e experiência acadêmica/prática em diferentes áreas da t
 - 🐧 Linux e administração de sistemas
 - ☁️ Cloud Computing
 - 📊 Monitoramento de infraestrutura
-- ⚙️ Automação
 - 🌎 Desenvolvimento Web
 
 Minha formação em Redes de Computadores me proporcionou uma base sólida em infraestrutura, enquanto meus estudos e projetos pessoais me permitem explorar cada vez mais o desenvolvimento de software e outras áreas da computação.
