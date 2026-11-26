@@ -38,14 +38,14 @@ Busco transformar aprendizado acadêmico em projetos práticos e desenvolver min
 
 ## Projetos em destaque
 
-| Projeto | Foco | Tecnologias |
-| --- | --- | --- |
-| [Portfólio](https://github.com/JoaoT-dev/Portifolio) | Website pessoal, apresentação e catálogo de projetos | HTML, CSS, JavaScript |
-| [Thévenin e Norton](https://github.com/JoaoT-dev/Thevenin-Norton) | Projeto acadêmico de faculdade: aplicação educacional interativa para análise de circuitos elétricos | HTML, CSS, JavaScript |
-| [Azure AI Fundamentals](https://github.com/JoaoT-dev/Microsoft-Azure-AI-Fundamentals-AI-901) | Experimentos práticos com Azure AI Foundry e modelos de IA | Python, Azure AI, OpenAI |
-| [Fundamentos Power BI](https://github.com/JoaoT-dev/Fundamentos-Power-BI) | Dashboard e visualização de dados | Power BI, Power Query, DAX |
-| [Praticando JavaScript](https://github.com/JoaoT-dev/Praticando-JS) | Exercícios de lógica e manipulação do DOM | JavaScript, HTML, CSS |
-| [Catálogo de projetos](https://github.com/JoaoT-dev/Projects) | Documentação de projetos acadêmicos em redes, cloud, dados e infraestrutura | Redes, Cloud, Grafana, Prometheus |
+| Projeto                                                                                      | Foco                                                                                                 | Tecnologias                       |
+| -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------- |
+| [Portfólio](https://github.com/JoaoT-dev/Portifolio)                                         | Website pessoal, apresentação e catálogo de projetos                                                 | HTML, CSS, JavaScript             |
+| [Thévenin e Norton](https://github.com/JoaoT-dev/Thevenin-Norton)                            | Projeto acadêmico de faculdade: aplicação educacional interativa para análise de circuitos elétricos | HTML, CSS, JavaScript             |
+| [Azure AI Fundamentals](https://github.com/JoaoT-dev/Microsoft-Azure-AI-Fundamentals-AI-901) | Experimentos práticos com Azure AI Foundry e modelos de IA                                           | Python, Azure AI, OpenAI          |
+| [Fundamentos Power BI](https://github.com/JoaoT-dev/Fundamentos-Power-BI)                    | Dashboard e visualização de dados                                                                    | Power BI, Power Query, DAX        |
+| [Praticando JavaScript](https://github.com/JoaoT-dev/Praticando-JS)                          | Exercícios de lógica e manipulação do DOM                                                            | JavaScript, HTML, CSS             |
+| [Catálogo de projetos](https://github.com/JoaoT-dev/Projects)                                | Documentação de projetos acadêmicos em redes, cloud, dados e infraestrutura                          | Redes, Cloud, Grafana, Prometheus |
 
 ## Formação
 
